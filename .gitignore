@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded resumes
+resumes/
+
+# VS Code settings
+.vscode/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
